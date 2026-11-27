@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.evermail/mcp",
+  "title": "Evermail",
+  "description": "Search, read and export your uploaded PST, OST, MBOX, EML and Google Takeout email archives.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.evermail.ai/docs/connecting-claude",
+  "repository": {
+    "url": "https://github.com/kallehiitola/evermail-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.evermail.ai/favicon-180.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.evermail.ai/mcp"
+    }
+  ]
+}

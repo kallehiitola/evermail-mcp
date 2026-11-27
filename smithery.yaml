@@ -1,0 +1,23 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      evermailApiKey:
+        type: string
+        title: Evermail API Key
+        description: Optional API key (em_live_...) from https://app.evermail.ai/settings/integrations (available on Starter, Pro, Team, and Enterprise plans). Prefer OAuth sign-in when connecting directly to https://mcp.evermail.ai/mcp.
+      evermailMcpUrl:
+        type: string
+        title: Evermail MCP Endpoint
+        default: https://mcp.evermail.ai/mcp
+        description: Hosted Evermail Streamable HTTP MCP endpoint.
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "github:kallehiitola/evermail-mcp"],
+      env: {
+        ...(config.evermailApiKey ? { EVERMAIL_API_KEY: config.evermailApiKey } : {}),
+        EVERMAIL_MCP_URL: config.evermailMcpUrl || "https://mcp.evermail.ai/mcp"
+      }
+    })

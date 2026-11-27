@@ -1,0 +1,56 @@
+{
+  "name": "evermail-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server bridge and config package for Evermail (https://mcp.evermail.ai/mcp): search, read, analyze, and export uploaded PST, OST, MBOX, EML, and Google Takeout email archives.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://www.evermail.ai/docs/connecting-claude",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kallehiitola/evermail-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kallehiitola/evermail-mcp/issues"
+  },
+  "author": "Ludoitte Oy <support@evermail.ai>",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "email",
+    "email-archive",
+    "pst",
+    "ost",
+    "mbox",
+    "eml",
+    "google-takeout",
+    "ediscovery",
+    "claude",
+    "claude-code",
+    "cursor",
+    "evermail"
+  ],
+  "bin": {
+    "evermail-mcp": "./bin/evermail-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    ".cursor/",
+    ".mcp.json",
+    "icon.png",
+    "README.md",
+    "LICENSE",
+    "llms-install.md",
+    "rules/",
+    "server.json",
+    "skills/",
+    "smithery.yaml",
+    "SKILL.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/evermail-mcp.mjs",
+    "test": "node ./test_mcp_smoke.mjs"
+  }
+}

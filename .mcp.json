@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "evermail": {
+      "type": "http",
+      "url": "https://mcp.evermail.ai/mcp"
+    }
+  }
+}
