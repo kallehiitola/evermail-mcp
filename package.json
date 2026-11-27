@@ -7,7 +7,7 @@
   "homepage": "https://www.evermail.ai/docs/connecting-claude",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kallehiitola/evermail-mcp.git"
+    "url": "git+https://github.com/kallehiitola/evermail-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/kallehiitola/evermail-mcp/issues"
@@ -30,7 +30,7 @@
     "evermail"
   ],
   "bin": {
-    "evermail-mcp": "./bin/evermail-mcp.mjs"
+    "evermail-mcp": "bin/evermail-mcp.mjs"
   },
   "files": [
     "bin/",
