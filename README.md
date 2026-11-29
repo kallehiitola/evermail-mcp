@@ -89,7 +89,7 @@ Requires Node.js 18+ and an `em_live_` API key from [app.evermail.ai/settings/in
 }
 ```
 
-Once published to npm, you can also run `npx -y evermail-mcp`.
+The bridge is also on npm: `npx -y evermail-mcp` runs the same server, so you can use `"args": ["-y", "evermail-mcp"]` in the config above.
 
 ## Available Tools (9 Tools)
 
