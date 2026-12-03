@@ -4,7 +4,7 @@
 [![kallehiitola/evermail-mcp MCP server](https://glama.ai/mcp/servers/kallehiitola/evermail-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kallehiitola/evermail-mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.evermail%2Fmcp-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=ai.evermail%2Fmcp)
 
-Official **Model Context Protocol (MCP)** server and zero-dependency stdio bridge for [Evermail](https://www.evermail.ai), letting **Claude, Claude Code, Cursor, VS Code, Windsurf, and Cline** search, read, analyze, and export your uploaded email archives (**PST, OST, MBOX, EML, and Google Takeout**) directly inside a conversation.
+Official **Model Context Protocol (MCP)** server and zero-dependency stdio bridge for [Evermail](https://www.evermail.ai), letting **Claude, Claude Code, Cursor, VS Code, Windsurf, Cline, and the OpenAI Responses API** search, read, analyze, and export your uploaded email archives (**PST, OST, MBOX, EML, and Google Takeout**) directly inside a conversation.
 
 - **Hosted Streamable HTTP Endpoint:** `https://mcp.evermail.ai/mcp`
 - **Official MCP Registry ID:** `ai.evermail/mcp`
@@ -90,6 +90,30 @@ Requires Node.js 18+ and an `em_live_` API key from [app.evermail.ai/settings/in
 ```
 
 The bridge is also on npm: `npx -y evermail-mcp` runs the same server, so you can use `"args": ["-y", "evermail-mcp"]` in the config above.
+
+### 5. OpenAI Responses API (and where the ChatGPT web app stands)
+
+The OpenAI Responses API works today. Create an `em_live_` key in [Evermail Settings -> Integrations](https://app.evermail.ai/settings/integrations) and pass the hosted server as an `mcp` tool with the key in `headers`:
+
+```json
+{
+  "model": "gpt-5.6",
+  "input": "Find the Henderson contract from 2019 in my archive",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "evermail",
+      "server_url": "https://mcp.evermail.ai/mcp",
+      "headers": { "X-API-Key": "em_live_your_key_here" },
+      "require_approval": "never"
+    }
+  ]
+}
+```
+
+The ChatGPT web app (custom connectors in developer mode) is **not verified yet**. Evermail supports the OAuth sign-in that ChatGPT connectors use, but we have not walked that path end to end with a real account, so we do not publish steps for it. Current status: [Connecting Evermail to ChatGPT and OpenAI](https://www.evermail.ai/docs/connecting-chatgpt).
+
+Evermail's MCP tools read the archives stored in your Evermail account (uploaded PST, OST, MBOX, EML, MSG and Google Takeout files, or mail you imported into Evermail). They never send mail or change messages. To triage or reply in a live inbox, use a live-inbox MCP connector instead.
 
 ## Available Tools (9 Tools)
 
