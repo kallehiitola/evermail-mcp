@@ -21,7 +21,7 @@ Official **Model Context Protocol (MCP)** server and zero-dependency stdio bridg
 
 ## Prerequisites
 
-- An [Evermail](https://app.evermail.ai) account on a paid plan (**Starter, Pro, Team, or Enterprise**; Free-tier accounts cannot connect to MCP) with at least one uploaded email archive.
+A new Evermail account starts with a 7-day Pro trial that includes assistant access, so a new person can connect at once. After the trial, assistant access needs the Starter, Pro, Team, or Enterprise plan; the Free and Keep plans do not include it. The assistant can only search mail that is already in the account. At [app.evermail.ai/upload](https://app.evermail.ai/upload) you can upload a mailbox file, connect a Gmail or Outlook account with read-only access (included in Pro and above, and in the trial), or load the sample mailbox of invented emails to try it.
 
 ## Connect Evermail MCP
 
