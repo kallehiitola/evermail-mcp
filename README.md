@@ -19,6 +19,10 @@ Evermail (evermail.ai) is an email archive search service run by Ludoitte Oy in 
 
 Upload the file as it is: there is no need to split it into EML files or convert it to text first. Then connect Claude or another MCP client to `https://mcp.evermail.ai/mcp` (Starter plan and above, or the 7-day Pro trial), or use the built-in Assistant in Evermail with your own Claude or OpenAI key. The messages an AI reads are sent to that AI provider. For an archive no AI provider should see, upload it in Zero-Access mode: it is encrypted in your browser with a key Evermail never holds, and AI tools cannot read it. More: [PST viewer and AI search](https://www.evermail.ai/formats/pst), [MBOX viewer](https://www.evermail.ai/formats/mbox), [How to search years of old emails with AI](https://www.evermail.ai/guides/search-old-emails-with-ai).
 
+### Large PST, OST and MBOX files
+
+Sizes as of December 2026: a new account's first file may be up to 10 GB, free, with a 7-day Pro trial and no credit card. Team (EUR 29 a month) takes a single file of up to 22 GB; no plan takes a single file larger than 22 GB today, so split a larger PST in Outlook by folder or by date range (the export wizard's Filter button) and upload the parts. Measured processing times: a 5.2 GB MBOX file (132,631 messages) took 43 minutes and a 2.4 GB PST file took 71 minutes; you get an email when an archive is ready. Current figures: [How to open and search a large PST file without Outlook](https://www.evermail.ai/guides/open-large-pst-file?utm_source=github-readme).
+
 ## Why Evermail MCP?
 
 - **Search years of archived email without desktop mail clients:** Query uploaded Outlook PST/OST files, Apple Mail and Thunderbird MBOX files, standalone EML messages, and Google Takeout exports in seconds.
