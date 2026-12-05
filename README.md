@@ -11,6 +11,14 @@ Official **Model Context Protocol (MCP)** server and zero-dependency stdio bridg
 - **Documentation:** [Connecting Evermail to Claude](https://www.evermail.ai/docs/connecting-claude)
 - **Glama Connector Listing:** [glama.ai/mcp/connectors/ai.evermail/mcp](https://glama.ai/mcp/connectors/ai.evermail/mcp)
 
+## What is Evermail?
+
+Evermail (evermail.ai) is an email archive search service run by Ludoitte Oy in Finland. You upload old email archive files (PST, OST, MBOX, EML, MSG or a Google Takeout export), Evermail stores and processes them in the EU, and you search years of email in your browser or through this MCP server. It is not an email inbox or email client, and it is not related to Everymail (everymail.com), a separate email inbox service.
+
+### Searching PST and MBOX archives with AI
+
+Upload the file as it is: there is no need to split it into EML files or convert it to text first. Then connect Claude or another MCP client to `https://mcp.evermail.ai/mcp` (Starter plan and above, or the 7-day Pro trial), or use the built-in Assistant in Evermail with your own Claude or OpenAI key. The messages an AI reads are sent to that AI provider. For an archive no AI provider should see, upload it in Zero-Access mode: it is encrypted in your browser with a key Evermail never holds, and AI tools cannot read it. More: [PST viewer and AI search](https://www.evermail.ai/formats/pst), [MBOX viewer](https://www.evermail.ai/formats/mbox), [How to search years of old emails with AI](https://www.evermail.ai/guides/search-old-emails-with-ai).
+
 ## Why Evermail MCP?
 
 - **Search years of archived email without desktop mail clients:** Query uploaded Outlook PST/OST files, Apple Mail and Thunderbird MBOX files, standalone EML messages, and Google Takeout exports in seconds.
