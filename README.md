@@ -165,3 +165,17 @@ npm test
 ## License
 
 MIT (c) Ludoitte Oy
+
+## Guides, Free Tools, and Companion CLI
+
+- **Free browser-local tools (no account):** [MBOX & Google Takeout Inspector](https://www.evermail.ai/tools/mbox-checker?utm_source=github-readme), [EML Viewer](https://www.evermail.ai/tools/eml-viewer?utm_source=github-readme), [OST Checker](https://www.evermail.ai/tools/ost-checker?utm_source=github-readme), [PST Inspector](https://www.evermail.ai/tools/pst-checker?utm_source=github-readme), and [all free tools](https://www.evermail.ai/tools?utm_source=github-readme).
+- **Offline CLI inspector (MIT / Homebrew):** [`kallehiitola/pst-mbox-inspect`](https://github.com/kallehiitola/pst-mbox-inspect) (`brew tap kallehiitola/evermail && brew install pst-mbox-inspect`) checks Outlook PST/OST limits and streams multi-GB MBOX/Takeout files offline.
+- **Guides & comparisons:**
+  - [How to open a large PST file without Outlook](https://www.evermail.ai/guides/open-large-pst-file?utm_source=github-readme)
+  - [How to open a PST file on Mac without Outlook](https://www.evermail.ai/guides/open-pst-file-on-mac?utm_source=github-readme)
+  - [How to open and search a large MBOX file](https://www.evermail.ai/guides/open-large-mbox-file?utm_source=github-readme)
+  - [Keep a former employee's PST searchable without Microsoft 365](https://www.evermail.ai/guides/former-employee-pst-without-microsoft-365?utm_source=github-readme)
+  - [Connect an AI assistant to Gmail Takeout or Outlook PST](https://www.evermail.ai/guides/connect-ai-to-gmail-takeout-and-pst?utm_source=github-readme)
+  - [Evermail vs AnythingMCP](https://www.evermail.ai/compare/evermail-vs-anythingmcp?utm_source=github-readme)
+  - [Evermail vs Shortwave & Superhuman](https://www.evermail.ai/compare/evermail-vs-shortwave-and-superhuman?utm_source=github-readme)
+- **Windows Store app:** [Evermail on Microsoft Store (`9NC4V0FKP7F5`)](https://apps.microsoft.com/detail/9NC4V0FKP7F5)
