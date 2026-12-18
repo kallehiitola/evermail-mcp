@@ -4,6 +4,8 @@
 [![kallehiitola/evermail-mcp MCP server](https://glama.ai/mcp/servers/kallehiitola/evermail-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kallehiitola/evermail-mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.evermail%2Fmcp-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=ai.evermail%2Fmcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kallehiitola-evermail-mcp-4298e3ac/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kallehiitola-evermail-mcp-4298e3ac)
+
 Official **Model Context Protocol (MCP)** server and zero-dependency stdio bridge for [Evermail](https://www.evermail.ai), letting **Claude, Claude Code, Cursor, VS Code, Windsurf, Cline, and the OpenAI Responses API** search, read, analyze, and export your uploaded email archives (**PST, OST, MBOX, EML, and Google Takeout**) directly inside a conversation.
 
 - **Hosted Streamable HTTP Endpoint:** `https://mcp.evermail.ai/mcp`
